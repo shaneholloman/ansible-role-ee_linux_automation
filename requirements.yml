@@ -12,7 +12,7 @@ collections:
 - name: fedora.linux_system_roles
   version: 2.7.0
 - name: freeipa.ansible_freeipa
-  version: 1.17.0
+  version: 1.18.0
 - name: microsoft.sql
   version: 2.6.6
 - name: sap.linux
